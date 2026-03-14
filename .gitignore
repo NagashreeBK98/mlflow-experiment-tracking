@@ -1,0 +1,8 @@
+mlruns/
+mlflow.db
+*.pyc
+__pycache__/
+.ipynb_checkpoints/
+mlops-env/
+anaconda_projects/
+.env
